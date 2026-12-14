@@ -1,0 +1,1288 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAPGEN TECHNOLOGY | Laptop Sales, Chip-Level Service & Accessories</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f5f3ff',
+                            100: '#ede9fe',
+                            500: '#a855f7',
+                            600: '#9333ea',
+                            700: '#7e22ce',
+                            900: '#0b0818',
+                            950: '#06040e',
+                        },
+                        accent: {
+                            neon: '#c026d3',
+                            violet: '#8b5cf6',
+                            emerald: '#10b981',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #06040e;
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+        
+        /* Custom subtle neon purple tech grid background */
+        .tech-grid {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(168, 85, 247, 0.08) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(168, 85, 247, 0.08) 1px, transparent 1px);
+        }
+
+        /* Glassmorphism cards with subtle neon violet glow */
+        .glass-card {
+            background: rgba(14, 10, 28, 0.78);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(168, 85, 247, 0.16);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            border-color: rgba(192, 38, 211, 0.55);
+            transform: translateY(-4px);
+            box-shadow: 0 20px 35px -15px rgba(147, 51, 234, 0.32);
+        }
+
+        /* Circular Neon Emblem Glow */
+        .neon-logo-ring {
+            box-shadow: 0 0 22px rgba(168, 85, 247, 0.55), inset 0 0 12px rgba(192, 38, 211, 0.35);
+            border: 2px solid rgba(216, 180, 254, 0.65);
+        }
+
+        .neon-logo-hero-ring {
+            box-shadow: 0 0 45px rgba(168, 85, 247, 0.5), 0 0 90px rgba(126, 34, 206, 0.28);
+            border: 2px solid rgba(216, 180, 254, 0.6);
+        }
+
+        /* Floating WhatsApp pulse */
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 14px rgba(16, 185, 129, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+        }
+        .whatsapp-pulse {
+            animation: pulse-ring 2.2s infinite;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #06040e; }
+        ::-webkit-scrollbar-thumb { background: #241842; border-radius: 9999px; }
+        ::-webkit-scrollbar-thumb:hover { background: #9333ea; }
+    </style>
+</head>
+<body class="antialiased selection:bg-purple-600 selection:text-white">
+
+    <!-- Top Quick Contact Bar -->
+    <div class="bg-gradient-to-r from-[#130926] via-[#0b0716] to-[#130926] border-b border-purple-900/50 text-xs sm:text-sm py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-4 text-slate-300">
+                <span class="flex items-center gap-1.5">
+                    <i class="fa-solid fa-location-dot text-purple-400"></i>
+                    <span>Tamil Nadu, India • Open Mon–Sat: 9:30 AM – 8:30 PM</span>
+                </span>
+                <span class="hidden md:inline-flex items-center gap-1.5 text-emerald-400 font-medium">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                    Same-Day Express Service Available
+                </span>
+            </div>
+            <div class="flex items-center gap-3 ml-auto">
+                <a href="tel:+918883078242" class="inline-flex items-center gap-1.5 font-semibold text-white hover:text-purple-300 transition">
+                    <i class="fa-solid fa-phone text-purple-400"></i>
+                    <span>+91 88830 78242</span>
+                </a>
+                <span class="text-slate-600">|</span>
+                <a href="https://wa.me/918883078242?text=Hello%20LAPGEN%20TECHNOLOGY,%20I%20would%20like%20to%20enquire%20about%20laptop%20sales%20/%20service." target="_blank" rel="noopener" class="inline-flex items-center gap-1 text-emerald-400 hover:text-emerald-300 font-medium transition">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>WhatsApp Chat</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Main Navigation -->
+    <header class="sticky top-0 z-40 bg-[#06040e]/90 backdrop-blur-lg border-b border-purple-900/40">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between">
+            <!-- Brand Logo with Circular Neon Emblem -->
+            <a href="#home" class="flex items-center gap-3 group">
+                <div class="w-12 h-12 rounded-full overflow-hidden bg-[#090514] neon-logo-ring shrink-0 group-hover:scale-105 transition">
+                    <img src="Futuristic LAPGEN Neon Tech Emblem.png" alt="LAPGEN TECHNOLOGY Neon Emblem" onerror="handleLogoFallback(this)" class="brand-logo-img w-full h-full object-cover">
+                </div>
+                <div>
+                    <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight bg-gradient-to-r from-white via-slate-200 to-purple-300 bg-clip-text text-transparent block leading-none">
+                        LAPGEN <span class="text-purple-400">TECHNOLOGY</span>
+                    </span>
+                    <span class="text-[10px] sm:text-[11px] uppercase tracking-widest text-slate-400 font-medium">Your Laptop Service & Tech Partner</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+                <a href="#home" class="hover:text-purple-300 transition">Home</a>
+                <a href="#laptops" class="hover:text-purple-300 transition">Laptop Store</a>
+                <a href="#service" class="hover:text-purple-300 transition">Chip-Level Service</a>
+                <a href="#software" class="hover:text-purple-300 transition">Software Hub</a>
+                <a href="#accessories" class="hover:text-purple-300 transition">Accessories</a>
+                <a href="#why-us" class="hover:text-purple-300 transition">Why Us</a>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="hidden sm:flex items-center gap-3">
+                <a href="#service-booking" class="px-4 py-2.5 rounded-xl bg-slate-900/90 hover:bg-purple-950/70 text-white text-sm font-semibold border border-purple-800/60 transition">
+                    Book Repair
+                </a>
+                <a href="tel:+918883078242" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-purple-600 via-violet-600 to-fuchsia-600 hover:from-purple-500 hover:to-fuchsia-500 text-white text-sm font-semibold shadow-lg shadow-purple-600/30 flex items-center gap-2 transition">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <span>Call Now</span>
+                </a>
+            </div>
+
+            <!-- Mobile Hamburger Button -->
+            <button id="mobile-menu-btn" aria-label="Open menu" class="lg:hidden p-2.5 rounded-xl bg-slate-900 border border-purple-900/50 text-slate-300 hover:text-white">
+                <i class="fa-solid fa-bars text-lg"></i>
+            </button>
+        </nav>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-[#0b0718] border-b border-purple-900/50 px-4 pt-2 pb-5 space-y-2">
+            <a href="#home" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-slate-200 hover:bg-purple-950/60 font-medium">Home</a>
+            <a href="#laptops" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-slate-200 hover:bg-purple-950/60 font-medium">Laptop Sales (New / Refurbished / Used)</a>
+            <a href="#service" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-slate-200 hover:bg-purple-950/60 font-medium">Hardware & Chip-Level Service</a>
+            <a href="#software" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-slate-200 hover:bg-purple-950/60 font-medium">All Software Installation Hub</a>
+            <a href="#accessories" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-slate-200 hover:bg-purple-950/60 font-medium">Laptop Accessories Store</a>
+            <div class="pt-3 grid grid-cols-2 gap-3">
+                <a href="tel:+918883078242" class="py-3 rounded-xl bg-purple-600 text-white text-center font-semibold text-sm">
+                    <i class="fa-solid fa-phone mr-1.5"></i> Call +91 88830 78242
+                </a>
+                <a href="https://wa.me/918883078242?text=Hi%20LAPGEN%20TECHNOLOGY,%20I%20need%20help%20with%20a%20laptop." target="_blank" rel="noopener" class="py-3 rounded-xl bg-emerald-600 text-white text-center font-semibold text-sm">
+                    <i class="fa-brands fa-whatsapp mr-1.5"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="relative tech-grid pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden">
+        <!-- Ambient Neon Purple & Violet Glow Effects -->
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-purple-600/25 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute top-1/2 -right-24 w-96 h-96 bg-fuchsia-600/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Hero Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple-950/80 border border-purple-500/40 text-purple-200 text-xs sm:text-sm font-semibold">
+                        <i class="fa-solid fa-shield-halved text-purple-400"></i>
+                        <span>Your Laptop Service & Technology Partner</span>
+                    </div>
+
+                    <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl tracking-tight text-white leading-[1.12]">
+                        Complete Laptop <span class="text-transparent bg-clip-text bg-gradient-to-r from-slate-100 via-purple-300 to-fuchsia-400">Sales, Service & Software</span> Hub
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Welcome to <strong class="text-white">LAPGEN TECHNOLOGY</strong>. Whether you need Brand New, Certified Refurbished (Republic), or Budget Second-Hand laptops, chip-level motherboard repairs, complete OS & software installation, or genuine accessories—we deliver trusted solutions under one roof.
+                    </p>
+
+                    <!-- Quick Service Pill Highlights -->
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-2.5 pt-1">
+                        <span class="px-3 py-1.5 rounded-lg bg-[#0d091d] border border-purple-900/50 text-xs sm:text-sm text-slate-200 flex items-center gap-2">
+                            <i class="fa-solid fa-laptop text-purple-400"></i> New & Refurbished Laptops
+                        </span>
+                        <span class="px-3 py-1.5 rounded-lg bg-[#0d091d] border border-purple-900/50 text-xs sm:text-sm text-slate-200 flex items-center gap-2">
+                            <i class="fa-solid fa-microchip text-fuchsia-400"></i> Chip-Level Repair
+                        </span>
+                        <span class="px-3 py-1.5 rounded-lg bg-[#0d091d] border border-purple-900/50 text-xs sm:text-sm text-slate-200 flex items-center gap-2">
+                            <i class="fa-brands fa-windows text-violet-400"></i> All Software Setup
+                        </span>
+                        <span class="px-3 py-1.5 rounded-lg bg-[#0d091d] border border-purple-900/50 text-xs sm:text-sm text-slate-200 flex items-center gap-2">
+                            <i class="fa-solid fa-plug text-emerald-400"></i> Genuine Accessories
+                        </span>
+                    </div>
+
+                    <!-- Primary Hero CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-3">
+                        <a href="#service-booking" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-gradient-to-r from-purple-600 via-violet-600 to-fuchsia-600 hover:from-purple-500 hover:to-fuchsia-500 text-white font-bold text-base shadow-xl shadow-purple-600/30 flex items-center justify-center gap-2.5 transition transform hover:-translate-y-0.5">
+                            <i class="fa-solid fa-screwdriver-wrench"></i>
+                            <span>Book Laptop Service</span>
+                        </a>
+                        <a href="#laptops" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-[#0e0a1f] hover:bg-purple-950/60 text-white font-bold text-base border border-purple-800/60 hover:border-purple-400 flex items-center justify-center gap-2.5 transition">
+                            <i class="fa-solid fa-store text-purple-400"></i>
+                            <span>Explore Laptops</span>
+                        </a>
+                    </div>
+
+                    <!-- Direct Contact Strip -->
+                    <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-6 border-t border-purple-900/40">
+                        <a href="tel:+918883078242" class="flex items-center gap-3 group">
+                            <div class="w-11 h-11 rounded-xl bg-purple-500/15 border border-purple-500/40 flex items-center justify-center text-purple-300 group-hover:bg-purple-600 group-hover:text-white transition">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="text-left">
+                                <span class="text-xs text-slate-400 block">Direct Helpline</span>
+                                <span class="text-base font-bold text-white group-hover:text-purple-300 transition">+91 88830 78242</span>
+                            </div>
+                        </a>
+                        <a href="https://wa.me/918883078242?text=Hello%20LAPGEN%20TECHNOLOGY,%20I%20would%20like%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener" class="flex items-center gap-3 group">
+                            <div class="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 group-hover:bg-emerald-600 group-hover:text-white transition">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                            </div>
+                            <div class="text-left">
+                                <span class="text-xs text-slate-400 block">Instant Support</span>
+                                <span class="text-base font-bold text-emerald-400 group-hover:text-emerald-300 transition">WhatsApp Enquiry</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Hero Visual Emblem Showcase & Quick Navigation Card -->
+                <div class="lg:col-span-5">
+                    <div class="glass-card rounded-3xl p-6 sm:p-8 relative overflow-hidden">
+                        <!-- Prominent Circular Neon Emblem Showcase -->
+                        <div class="flex flex-col items-center text-center pb-6 mb-6 border-b border-purple-900/40">
+                            <div class="relative group">
+                                <div class="w-44 h-44 sm:w-52 sm:h-52 rounded-full overflow-hidden bg-[#080412] neon-logo-hero-ring mx-auto transition duration-500 group-hover:scale-105">
+                                    <img src="Futuristic LAPGEN Neon Tech Emblem.png" alt="LAPGEN TECHNOLOGY Official Logo" onerror="handleLogoFallback(this)" class="brand-logo-img w-full h-full object-cover">
+                                </div>
+                                <!-- Subtle Logo Swap/Preview Button for Local File Testing -->
+                                <label for="logo-upload-input" title="Upload or preview custom logo file" class="cursor-pointer mt-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-purple-950/90 hover:bg-purple-800/80 border border-purple-500/40 text-[11px] font-semibold text-purple-200 transition">
+                                    <i class="fa-solid fa-image"></i>
+                                    <span>Change / Preview Logo File</span>
+                                </label>
+                                <input type="file" id="logo-upload-input" accept="image/*" class="hidden">
+                            </div>
+                        </div>
+
+                        <div class="space-y-3">
+                            <a href="#laptops" class="flex items-center justify-between p-3 rounded-2xl bg-[#0a0716]/90 hover:bg-purple-950/50 border border-purple-900/40 transition group">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-purple-600/20 text-purple-300 flex items-center justify-center text-lg">
+                                        <i class="fa-solid fa-laptop"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-white text-sm">New, Refurbished & Used Laptops</h3>
+                                        <p class="text-xs text-slate-400">Republic Certified & Branded Models</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-xs text-slate-500 group-hover:text-purple-300 transition"></i>
+                            </a>
+
+                            <a href="#service" class="flex items-center justify-between p-3 rounded-2xl bg-[#0a0716]/90 hover:bg-purple-950/50 border border-purple-900/40 transition group">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-fuchsia-600/20 text-fuchsia-300 flex items-center justify-center text-lg">
+                                        <i class="fa-solid fa-microchip"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-white text-sm">Chip-Level & Hardware Service</h3>
+                                        <p class="text-xs text-slate-400">Motherboard, Screen, Battery & Hinges</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-xs text-slate-500 group-hover:text-purple-300 transition"></i>
+                            </a>
+
+                            <a href="#software" class="flex items-center justify-between p-3 rounded-2xl bg-[#0a0716]/90 hover:bg-purple-950/50 border border-purple-900/40 transition group">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-violet-600/20 text-violet-300 flex items-center justify-center text-lg">
+                                        <i class="fa-solid fa-compact-disc"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-white text-sm">All Software & OS Installation</h3>
+                                        <p class="text-xs text-slate-400">Windows, macOS, Office, Adobe & CAD</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-xs text-slate-500 group-hover:text-purple-300 transition"></i>
+                            </a>
+
+                            <a href="#accessories" class="flex items-center justify-between p-3 rounded-2xl bg-[#0a0716]/90 hover:bg-purple-950/50 border border-purple-900/40 transition group">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-emerald-600/20 text-emerald-400 flex items-center justify-center text-lg">
+                                        <i class="fa-solid fa-headphones"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-white text-sm">Genuine Laptop Accessories</h3>
+                                        <p class="text-xs text-slate-400">Chargers, NVMe SSD, RAM, Bags & Hubs</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-xs text-slate-500 group-hover:text-purple-300 transition"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. LAPTOP SALES CATALOG (FILTERABLE) -->
+    <section id="laptops" class="py-20 bg-[#080514] border-t border-purple-950/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="text-purple-400 font-semibold text-sm uppercase tracking-wider">Laptop Sales Store</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-1">
+                        Explore Our Laptop Collection
+                    </h2>
+                    <p class="text-slate-400 mt-2 max-w-2xl">
+                        Choose from sealed Brand New laptops, A+ Grade Certified Refurbished ("Republic" Series) business laptops, or budget-friendly Tested Second-Hand laptops.
+                    </p>
+                </div>
+
+                <!-- Category Filter Buttons -->
+                <div class="flex flex-wrap gap-2 bg-[#0d091f] p-1.5 rounded-2xl border border-purple-900/50 self-start md:self-auto" role="tablist">
+                    <button onclick="filterLaptops('all')" data-filter="all" class="laptop-filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-purple-600 text-white transition">
+                        All Laptops
+                    </button>
+                    <button onclick="filterLaptops('new')" data-filter="new" class="laptop-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-300 hover:text-white transition">
+                        Brand New
+                    </button>
+                    <button onclick="filterLaptops('refurbished')" data-filter="refurbished" class="laptop-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-300 hover:text-white transition">
+                        Refurbished (Republic)
+                    </button>
+                    <button onclick="filterLaptops('secondhand')" data-filter="secondhand" class="laptop-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-300 hover:text-white transition">
+                        Second-Hand
+                    </button>
+                </div>
+            </div>
+
+            <!-- Dynamic Laptop Grid -->
+            <div id="laptop-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Cards rendered via JavaScript for clean interactivity -->
+            </div>
+
+            <!-- Custom Laptop Request Banner -->
+            <div class="mt-12 glass-card rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6 border-purple-500/30">
+                <div class="flex items-center gap-4 text-center md:text-left flex-col md:flex-row">
+                    <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-purple-600 to-fuchsia-600 flex items-center justify-center text-white text-2xl shrink-0 shadow-lg shadow-purple-600/30">
+                        <i class="fa-solid fa-magnifying-glass-dollar"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-display font-bold text-xl text-white">Looking for a Specific Laptop Model or Budget?</h3>
+                        <p class="text-slate-300 text-sm mt-1">We stock Dell, HP, Lenovo, Apple MacBook, ASUS, and Acer laptops starting from ₹14,500. Message us your requirement for live stock photos & best pricing!</p>
+                    </div>
+                </div>
+                <a href="https://wa.me/918883078242?text=Hello%20LAPGEN%20TECHNOLOGY,%20I%20am%20looking%20for%20a%20laptop.%20Please%20share%20available%20models%20and%20prices." target="_blank" rel="noopener" class="px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm shrink-0 flex items-center gap-2 shadow-lg shadow-emerald-600/20 transition">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Ask Stock on WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ALL-IN-ONE LAPTOP SERVICE & REPAIR CENTER -->
+    <section id="service" class="py-20 tech-grid border-t border-purple-950/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-purple-400 font-semibold text-sm uppercase tracking-wider">Hardware & Chip-Level Center</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-1">
+                    Expert Laptop Service & Repair
+                </h2>
+                <p class="text-slate-400 mt-3">
+                    Equipped with advanced BGA rework stations, schematic diagnostics, and 100% genuine spare parts for all major laptop brands.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                <!-- Left 7 Cols: Service Capabilities Grid -->
+                <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+                    <div class="glass-card rounded-2xl p-6">
+                        <div class="w-12 h-12 rounded-xl bg-purple-600/20 text-purple-300 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-white">Chip-Level Motherboard Repair</h3>
+                        <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+                            No-power issues, dead motherboard recovery, short-circuit tracing, BIOS programming, IO controller & GPU chip reballing.
+                        </p>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6">
+                        <div class="w-12 h-12 rounded-xl bg-fuchsia-600/20 text-fuchsia-300 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-display"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-white">Screen & Display Replacement</h3>
+                        <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+                            Broken, flickering, or dim screens replaced with original FHD/IPS/Touch panels with zero dead-pixel warranty.
+                        </p>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-600/20 text-emerald-400 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-battery-full"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-white">Battery & Keyboard Replacement</h3>
+                        <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+                            OEM-grade internal & external batteries and backlit/standard keyboards fitted cleanly on the same day.
+                        </p>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6">
+                        <div class="w-12 h-12 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-screwdriver"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-white">Hinge & Body Fabrication</h3>
+                        <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+                            Broken laptop hinges, cracked base panels, and loose bezels permanently reinforced and restored like new.
+                        </p>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6">
+                        <div class="w-12 h-12 rounded-xl bg-rose-500/20 text-rose-400 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-fan"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-white">Overheating & Thermal Service</h3>
+                        <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+                            Deep dust cleaning, cooling fan replacement, and high-conductivity thermal paste application to stop thermal throttling.
+                        </p>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-6">
+                        <div class="w-12 h-12 rounded-xl bg-violet-500/20 text-violet-300 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-white">Charging Port & Speaker Fix</h3>
+                        <p class="text-sm text-slate-400 mt-2 leading-relaxed">
+                            DC power jack, USB-C PD charging port repair, Wi-Fi card issues, webcam, and crackling speaker replacements.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right 5 Cols: Interactive Service Booking Form -->
+                <div id="service-booking" class="lg:col-span-5 glass-card rounded-3xl p-6 sm:p-8 border-purple-500/40 shadow-2xl">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-purple-600 to-fuchsia-600 flex items-center justify-center text-white text-lg">
+                            <i class="fa-solid fa-calendar-check"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-display font-bold text-xl text-white">Book a Laptop Service</h3>
+                            <p class="text-xs text-slate-400">Instant priority ticket & WhatsApp confirmation</p>
+                        </div>
+                    </div>
+
+                    <form id="repair-form" class="space-y-4">
+                        <div>
+                            <label for="cust-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Your Name *</label>
+                            <input type="text" id="cust-name" required placeholder="e.g., Karthik Raj" class="w-full px-4 py-3 rounded-xl bg-[#090616] border border-purple-900/60 text-white placeholder-slate-500 focus:outline-none focus:border-purple-400 text-sm">
+                        </div>
+
+                        <div>
+                            <label for="cust-phone" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Mobile / WhatsApp Number *</label>
+                            <input type="tel" id="cust-phone" required placeholder="e.g., +91 98765 43210" class="w-full px-4 py-3 rounded-xl bg-[#090616] border border-purple-900/60 text-white placeholder-slate-500 focus:outline-none focus:border-purple-400 text-sm">
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="laptop-brand" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Laptop Brand *</label>
+                                <select id="laptop-brand" required class="w-full px-4 py-3 rounded-xl bg-[#090616] border border-purple-900/60 text-white focus:outline-none focus:border-purple-400 text-sm">
+                                    <option value="Dell">Dell</option>
+                                    <option value="HP">HP</option>
+                                    <option value="Lenovo">Lenovo</option>
+                                    <option value="Apple MacBook">Apple MacBook</option>
+                                    <option value="ASUS">ASUS</option>
+                                    <option value="Acer">Acer</option>
+                                    <option value="MSI / Other">MSI / Other</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="issue-type" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Service Needed *</label>
+                                <select id="issue-type" required class="w-full px-4 py-3 rounded-xl bg-[#090616] border border-purple-900/60 text-white focus:outline-none focus:border-purple-400 text-sm">
+                                    <option value="Chip-Level / No Power">Chip-Level / No Power</option>
+                                    <option value="OS & Software Installation">OS & Software Install</option>
+                                    <option value="Screen / Display Change">Screen / Display Change</option>
+                                    <option value="Battery / Keyboard Change">Battery / Keyboard</option>
+                                    <option value="Hinge / Body Repair">Hinge / Body Repair</option>
+                                    <option value="SSD / RAM Speed Upgrade">SSD / RAM Upgrade</option>
+                                    <option value="General Service & Thermal Paste">General Service & Cooling</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="issue-notes" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Problem Description (Optional)</label>
+                            <textarea id="issue-notes" rows="2" placeholder="Briefly describe the issue or model number..." class="w-full px-4 py-3 rounded-xl bg-[#090616] border border-purple-900/60 text-white placeholder-slate-500 focus:outline-none focus:border-purple-400 text-sm"></textarea>
+                        </div>
+
+                        <div class="pt-2 space-y-2.5">
+                            <button type="submit" class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white font-bold text-sm shadow-lg shadow-emerald-600/25 flex items-center justify-center gap-2 transition">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                                <span>Send Booking via WhatsApp</span>
+                            </button>
+                            <button type="button" onclick="confirmInstantTicket()" class="w-full py-3 px-5 rounded-xl bg-[#120c29] hover:bg-purple-950/80 text-purple-200 font-semibold text-xs sm:text-sm border border-purple-800/60 transition">
+                                Generate Instant Service Ticket ID
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Ticket Confirmation Box (Hidden until triggered) -->
+                    <div id="ticket-confirmation" class="hidden mt-5 p-4 rounded-2xl bg-emerald-950/70 border border-emerald-500/40 text-sm">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-emerald-400 text-lg mt-0.5"></i>
+                            <div>
+                                <h4 class="font-bold text-emerald-300">Service Request Logged!</h4>
+                                <p id="ticket-details" class="text-slate-300 text-xs mt-1 leading-relaxed"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. COMPLETE SOFTWARE INSTALLATION HUB -->
+    <section id="software" class="py-20 bg-[#080514] border-t border-purple-950/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="text-purple-400 font-semibold text-sm uppercase tracking-wider">Software & OS Solutions</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-1">
+                        Complete Software Installation Hub
+                    </h2>
+                    <p class="text-slate-400 mt-2 max-w-2xl">
+                        Clean OS installations, genuine productivity suites, engineering/design tools, driver optimization, and virus-free system tuning.
+                    </p>
+                </div>
+                <a href="https://wa.me/918883078242?text=Hello%20LAPGEN%20TECHNOLOGY,%20I%20need%20software%20installation%20for%20my%20laptop." target="_blank" rel="noopener" class="px-5 py-3 rounded-xl bg-gradient-to-r from-purple-600 to-fuchsia-600 hover:from-purple-500 hover:to-fuchsia-500 text-white font-semibold text-sm self-start lg:self-auto inline-flex items-center gap-2 shadow-lg shadow-purple-600/25 transition">
+                    <i class="fa-solid fa-download"></i>
+                    <span>Request Custom Software Setup</span>
+                </a>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Software Card 1 -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-purple-500/15 text-purple-300 flex items-center justify-center text-2xl">
+                                <i class="fa-brands fa-windows"></i>
+                            </div>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-purple-950 text-purple-300 border border-purple-800/50">OS Setup</span>
+                        </div>
+                        <h3 class="font-bold text-lg text-white">Windows 11 / 10, macOS & Linux</h3>
+                        <p class="text-sm text-slate-400 mt-2">
+                            Fresh OS installation with full hardware driver configuration, dual-boot setup (Ubuntu/Kali Linux), and zero-bloat optimization.
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-purple-900/40 flex items-center justify-between">
+                        <span class="text-xs text-slate-400">Includes All Drivers</span>
+                        <button onclick="enquireItem('OS Installation (Windows / macOS / Linux)')" class="text-xs font-bold text-purple-300 hover:text-fuchsia-300 flex items-center gap-1">
+                            <span>Enquire Now</span> <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Software Card 2 -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-orange-500/15 text-orange-400 flex items-center justify-center text-2xl">
+                                <i class="fa-solid fa-file-word"></i>
+                            </div>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-purple-950 text-orange-300 border border-purple-800/50">Productivity</span>
+                        </div>
+                        <h3 class="font-bold text-lg text-white">MS Office & Accounting Suites</h3>
+                        <p class="text-sm text-slate-400 mt-2">
+                            Microsoft Office (Word, Excel, PowerPoint, Outlook), Tally Prime, PDF editors, Tamil/Unicode typing tools, and business software.
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-purple-900/40 flex items-center justify-between">
+                        <span class="text-xs text-slate-400">Office & Student Ready</span>
+                        <button onclick="enquireItem('MS Office & Accounting Software Setup')" class="text-xs font-bold text-purple-300 hover:text-fuchsia-300 flex items-center gap-1">
+                            <span>Enquire Now</span> <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Software Card 3 -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-fuchsia-500/15 text-fuchsia-400 flex items-center justify-center text-2xl">
+                                <i class="fa-solid fa-pen-nib"></i>
+                            </div>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-purple-950 text-fuchsia-300 border border-purple-800/50">Creative & CAD</span>
+                        </div>
+                        <h3 class="font-bold text-lg text-white">Adobe Creative Suite & AutoCAD</h3>
+                        <p class="text-sm text-slate-400 mt-2">
+                            Photoshop, Premiere Pro, After Effects, Illustrator, CorelDRAW, AutoCAD, SolidWorks, MATLAB, and video editing suites.
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-purple-900/40 flex items-center justify-between">
+                        <span class="text-xs text-slate-400">Creators & Engineers</span>
+                        <button onclick="enquireItem('Adobe Creative Suite / AutoCAD Setup')" class="text-xs font-bold text-purple-300 hover:text-fuchsia-300 flex items-center gap-1">
+                            <span>Enquire Now</span> <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Software Card 4 -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-2xl">
+                                <i class="fa-solid fa-shield-virus"></i>
+                            </div>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-purple-950 text-emerald-300 border border-purple-800/50">Security</span>
+                        </div>
+                        <h3 class="font-bold text-lg text-white">Antivirus & Malware Removal</h3>
+                        <p class="text-sm text-slate-400 mt-2">
+                            Deep virus/ransomware cleanup and genuine 1-Year / 3-Year Antivirus protection (Kaspersky, Quick Heal, Bitdefender, McAfee).
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-purple-900/40 flex items-center justify-between">
+                        <span class="text-xs text-slate-400">Total Internet Security</span>
+                        <button onclick="enquireItem('Antivirus & Malware Cleanup')" class="text-xs font-bold text-purple-300 hover:text-fuchsia-300 flex items-center gap-1">
+                            <span>Enquire Now</span> <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Software Card 5 -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-cyan-500/15 text-cyan-400 flex items-center justify-center text-2xl">
+                                <i class="fa-solid fa-database"></i>
+                            </div>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-purple-950 text-cyan-300 border border-purple-800/50">Recovery</span>
+                        </div>
+                        <h3 class="font-bold text-lg text-white">Data Recovery & Cloud Backup</h3>
+                        <p class="text-sm text-slate-400 mt-2">
+                            Safe file recovery from formatted drives, corrupted partitions, non-booting laptops, and seamless OS cloning to new SSDs.
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-purple-900/40 flex items-center justify-between">
+                        <span class="text-xs text-slate-400">100% Data Privacy</span>
+                        <button onclick="enquireItem('Data Recovery & SSD Cloning')" class="text-xs font-bold text-purple-300 hover:text-fuchsia-300 flex items-center gap-1">
+                            <span>Enquire Now</span> <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Software Card 6 -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="w-12 h-12 rounded-xl bg-violet-500/15 text-violet-300 flex items-center justify-center text-2xl">
+                                <i class="fa-solid fa-gauge-high"></i>
+                            </div>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-purple-950 text-violet-300 border border-purple-800/50">Speed Boost</span>
+                        </div>
+                        <h3 class="font-bold text-lg text-white">Slow Laptop Speed Optimization</h3>
+                        <p class="text-sm text-slate-400 mt-2">
+                            Fix 100% disk usage, startup lag, blue-screen (BSOD) errors, BIOS firmware updates, and background registry cleanup.
+                        </p>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-purple-900/40 flex items-center justify-between">
+                        <span class="text-xs text-slate-400">Make Old Laptops Fast</span>
+                        <button onclick="enquireItem('Laptop Speed & Performance Optimization')" class="text-xs font-bold text-purple-300 hover:text-fuchsia-300 flex items-center gap-1">
+                            <span>Enquire Now</span> <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. LAPTOP ACCESSORIES & UPGRADES STORE -->
+    <section id="accessories" class="py-20 tech-grid border-t border-purple-950/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-purple-400 font-semibold text-sm uppercase tracking-wider">Accessories & Upgrades</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-1">
+                    Essential Laptop Accessories Store
+                </h2>
+                <p class="text-slate-400 mt-3">
+                    Upgrade your productivity and protect your device with original chargers, high-speed SSDs, RAM modules, ergonomic stands, and wireless peripherals.
+                </p>
+            </div>
+
+            <div id="accessories-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Accessories rendered via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. WHY CHOOSE LAPGEN TECHNOLOGY (ANIMATED COUNTERS) -->
+    <section id="why-us" class="py-20 bg-gradient-to-b from-[#080514] to-purple-950/30 border-t border-purple-950/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-purple-400 font-semibold text-sm uppercase tracking-wider">Why Choose Us</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-1">
+                    Trusted by Students, Professionals & Businesses
+                </h2>
+            </div>
+
+            <!-- Stats Counter Strip -->
+            <div id="stats-section" class="grid grid-cols-2 lg:grid-cols-4 gap-5 mb-14">
+                <div class="glass-card rounded-2xl p-6 text-center">
+                    <div class="text-3xl sm:text-4xl font-display font-extrabold text-purple-400">
+                        <span class="counter" data-target="3500">0</span>+
+                    </div>
+                    <p class="text-sm font-medium text-slate-300 mt-2">Laptops Repaired</p>
+                </div>
+
+                <div class="glass-card rounded-2xl p-6 text-center">
+                    <div class="text-3xl sm:text-4xl font-display font-extrabold text-fuchsia-400">
+                        <span class="counter" data-target="2800">0</span>+
+                    </div>
+                    <p class="text-sm font-medium text-slate-300 mt-2">Happy Customers</p>
+                </div>
+
+                <div class="glass-card rounded-2xl p-6 text-center">
+                    <div class="text-3xl sm:text-4xl font-display font-extrabold text-emerald-400">
+                        <span class="counter" data-target="100">0</span>%
+                    </div>
+                    <p class="text-sm font-medium text-slate-300 mt-2">Genuine Spare Parts</p>
+                </div>
+
+                <div class="glass-card rounded-2xl p-6 text-center">
+                    <div class="text-3xl sm:text-4xl font-display font-extrabold text-amber-400">
+                        <span class="counter" data-target="90">0</span>%
+                    </div>
+                    <p class="text-sm font-medium text-slate-300 mt-2">Same-Day Service</p>
+                </div>
+            </div>
+
+            <!-- 4 Trust Pillars -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-5 rounded-2xl bg-[#0d091f]/80 border border-purple-900/40">
+                    <i class="fa-solid fa-magnifying-glass text-purple-400 text-xl mb-3"></i>
+                    <h3 class="font-bold text-white text-base">Transparent Pricing</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1.5">Free initial diagnosis and upfront repair estimate before we touch a single component.</p>
+                </div>
+                <div class="p-5 rounded-2xl bg-[#0d091f]/80 border border-purple-900/40">
+                    <i class="fa-solid fa-award text-fuchsia-400 text-xl mb-3"></i>
+                    <h3 class="font-bold text-white text-base">Warranty Assured</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1.5">Up to 1-year warranty on refurbished laptops, replacement screens, batteries, and SSD upgrades.</p>
+                </div>
+                <div class="p-5 rounded-2xl bg-[#0d091f]/80 border border-purple-900/40">
+                    <i class="fa-solid fa-user-shield text-emerald-400 text-xl mb-3"></i>
+                    <h3 class="font-bold text-white text-base">100% Data Safety</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1.5">Strict privacy protocols ensure your personal photos, office files, and data remain untouched.</p>
+                </div>
+                <div class="p-5 rounded-2xl bg-[#0d091f]/80 border border-purple-900/40">
+                    <i class="fa-solid fa-headset text-violet-400 text-xl mb-3"></i>
+                    <h3 class="font-bold text-white text-base">Dedicated Support</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-1.5">Direct phone & WhatsApp assistance at +91 88830 78242 for instant troubleshooting.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FOOTER & CONTACT HUB -->
+    <footer id="contact" class="bg-[#05030b] border-t border-purple-900/40 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-purple-900/40">
+                <!-- Col 1: Brand with Circular Neon Emblem -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3.5">
+                        <div class="w-14 h-14 rounded-full overflow-hidden bg-[#090514] neon-logo-ring shrink-0">
+                            <img src="Futuristic LAPGEN Neon Tech Emblem.png" alt="LAPGEN TECHNOLOGY Neon Emblem" onerror="handleLogoFallback(this)" class="brand-logo-img w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <span class="font-display font-extrabold text-xl text-white block leading-tight">
+                                LAPGEN <span class="text-purple-400">TECHNOLOGY</span>
+                            </span>
+                            <span class="text-[11px] text-slate-400">Your Laptop Service & Tech Partner</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Your trusted destination for Brand New, Certified Refurbished, and Second-Hand laptops, chip-level motherboard repairs, complete software setup, and accessories.
+                    </p>
+                    <div class="flex items-center gap-3 pt-1">
+                        <a href="tel:+918883078242" class="w-10 h-10 rounded-xl bg-[#0e0a1f] hover:bg-purple-600 border border-purple-900/50 flex items-center justify-center text-slate-300 hover:text-white transition" aria-label="Call LAPGEN TECHNOLOGY">
+                            <i class="fa-solid fa-phone"></i>
+                        </a>
+                        <a href="https://wa.me/918883078242" target="_blank" rel="noopener" class="w-10 h-10 rounded-xl bg-[#0e0a1f] hover:bg-emerald-600 border border-purple-900/50 flex items-center justify-center text-slate-300 hover:text-white transition" aria-label="WhatsApp LAPGEN TECHNOLOGY">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-base mb-4">Quick Navigation</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li><a href="#home" class="hover:text-purple-300 transition">Home</a></li>
+                        <li><a href="#laptops" class="hover:text-purple-300 transition">New & Refurbished Laptops</a></li>
+                        <li><a href="#service" class="hover:text-purple-300 transition">Chip-Level Service Center</a></li>
+                        <li><a href="#software" class="hover:text-purple-300 transition">Software Installation Hub</a></li>
+                        <li><a href="#accessories" class="hover:text-purple-300 transition">Laptop Accessories Store</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Popular Services -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-base mb-4">Core Services</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li>Motherboard IC & Chip Repair</li>
+                        <li>Windows 11 / macOS / Linux Setup</li>
+                        <li>Original Battery & Screen Replacement</li>
+                        <li>NVMe SSD & DDR4/DDR5 RAM Upgrade</li>
+                        <li>Republic Certified Refurbished Laptops</li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Contact Details -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-base mb-4">Contact & Support</h4>
+                    <ul class="space-y-3 text-sm text-slate-300">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-phone text-purple-400 mt-1"></i>
+                            <div>
+                                <span class="text-xs text-slate-400 block">Call / WhatsApp</span>
+                                <a href="tel:+918883078242" class="font-bold text-white hover:text-purple-300 transition">+91 88830 78242</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-clock text-purple-400 mt-1"></i>
+                            <div>
+                                <span class="text-xs text-slate-400 block">Working Hours</span>
+                                <span>Mon – Sat: 9:30 AM – 8:30 PM</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-purple-400 mt-1"></i>
+                            <div>
+                                <span class="text-xs text-slate-400 block">Service Region</span>
+                                <span>Tamil Nadu, India</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+                <p>&copy; <span id="current-year"></span> LAPGEN TECHNOLOGY. All Rights Reserved.</p>
+                <p>Laptop Sales • Chip-Level Service • Software Hub • Genuine Accessories</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Quick Chat Widget -->
+    <a href="https://wa.me/918883078242?text=Hello%20LAPGEN%20TECHNOLOGY,%20I%20would%20like%20to%20enquire%20about%20a%20laptop%20or%20repair%20service." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-3.5 rounded-full shadow-2xl whatsapp-pulse transition transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+        <span class="font-bold text-sm hidden sm:inline">Chat with Us</span>
+    </a>
+
+    <!-- Custom Toast Notification Box (Replaces alert) -->
+    <div id="toast-box" class="fixed bottom-20 right-5 z-50 hidden max-w-sm bg-[#120b26] border border-purple-500/60 text-white px-5 py-4 rounded-2xl shadow-2xl transition-all">
+        <div class="flex items-start gap-3">
+            <i class="fa-solid fa-circle-info text-purple-400 text-lg mt-0.5"></i>
+            <p id="toast-message" class="text-xs sm:text-sm leading-relaxed"></p>
+        </div>
+    </div>
+
+    <!-- JavaScript Interactivity -->
+    <script>
+        const BUSINESS_PHONE = "918883078242";
+
+        // Built-in SVG Neon Emblem Fallback matching 'Futuristic LAPGEN Neon Tech Emblem.png'
+        // Ensures the circular LT LAPGEN TECHNOLOGY emblem always renders crisply even in standalone previews
+        function handleLogoFallback(imgElement) {
+            imgElement.onerror = null;
+            const svgMarkup = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+                <defs>
+                    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" stop-color="#1e0b3b"/>
+                        <stop offset="100%" stop-color="#070410"/>
+                    </radialGradient>
+                    <linearGradient id="neonRing" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#e879f9"/>
+                        <stop offset="50%" stop-color="#a855f7"/>
+                        <stop offset="100%" stop-color="#6366f1"/>
+                    </linearGradient>
+                    <linearGradient id="silverGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#ffffff"/>
+                        <stop offset="50%" stop-color="#cbd5e1"/>
+                        <stop offset="100%" stop-color="#94a3b8"/>
+                    </linearGradient>
+                </defs>
+                <circle cx="150" cy="150" r="146" fill="url(#bgGrad)" stroke="url(#neonRing)" stroke-width="6"/>
+                <ellipse cx="150" cy="112" rx="88" ry="38" fill="none" stroke="url(#neonRing)" stroke-width="5" transform="rotate(-16 150 112)"/>
+                <text x="115" y="138" font-family="Arial Black, sans-serif" font-weight="900" font-size="82" fill="url(#silverGrad)" text-anchor="middle">L</text>
+                <text x="172" y="138" font-family="Arial Black, sans-serif" font-weight="900" font-size="76" fill="url(#neonRing)" text-anchor="middle">T</text>
+                <rect x="208" y="96" width="26" height="26" rx="4" fill="#1e0b3b" stroke="#e879f9" stroke-width="2.5"/>
+                <circle cx="221" cy="109" r="5" fill="#c026d3"/>
+                <text x="150" y="185" font-family="Arial Black, sans-serif" font-weight="900" font-size="38" letter-spacing="2" fill="url(#silverGrad)" text-anchor="middle">LAPGEN</text>
+                <line x1="46" y1="204" x2="82" y2="204" stroke="#c026d3" stroke-width="2.5"/>
+                <text x="150" y="209" font-family="Arial, sans-serif" font-weight="700" font-size="14" letter-spacing="3.5" fill="#e9d5ff" text-anchor="middle">TECHNOLOGY</text>
+                <line x1="218" y1="204" x2="254" y2="204" stroke="#c026d3" stroke-width="2.5"/>
+                <text x="150" y="232" font-family="Arial, sans-serif" font-size="9.5" fill="#cbd5e1" text-anchor="middle">Your Laptop Service &amp; Technology Partner</text>
+            </svg>`;
+            imgElement.src = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svgMarkup);
+        }
+
+        // Allow user to locally select & preview their logo file across Navbar, Hero & Footer
+        document.getElementById("logo-upload-input").addEventListener("change", function (e) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function (event) {
+                document.querySelectorAll(".brand-logo-img").forEach(img => {
+                    img.src = event.target.result;
+                });
+                showToast("Logo updated across Header, Hero showcase, and Footer!");
+            };
+            reader.readAsDataURL(file);
+        });
+
+        // 1. Laptop Catalog Data (Brand New, Certified Refurbished 'Republic', Second-Hand)
+        const laptopsData = [
+            {
+                id: 1,
+                category: "new",
+                badge: "Brand New • Sealed Box",
+                badgeColor: "bg-purple-600/20 text-purple-200 border-purple-500/40",
+                name: "ASUS Vivobook 15 (13th Gen)",
+                specs: "Intel Core i5-1335U • 16GB RAM • 512GB NVMe SSD • 15.6\" FHD IPS",
+                warranty: "1 Year Official Brand Warranty + Free Bag",
+                price: "₹52,990",
+                icon: "fa-laptop"
+            },
+            {
+                id: 2,
+                category: "refurbished",
+                badge: "Republic Certified Refurbished",
+                badgeColor: "bg-fuchsia-500/20 text-fuchsia-300 border-fuchsia-500/40",
+                name: "Dell Latitude 5420 Business Edition",
+                specs: "Intel Core i5 11th Gen • 16GB DDR4 • 512GB SSD • Backlit Keyboard",
+                warranty: "6 Months LAPGEN Warranty • A+ Mint Condition",
+                price: "₹26,500",
+                icon: "fa-briefcase"
+            },
+            {
+                id: 3,
+                category: "secondhand",
+                badge: "Pre-Owned • Quality Tested",
+                badgeColor: "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+                name: "Lenovo ThinkPad T480",
+                specs: "Intel Core i5 8th Gen • 8GB RAM • 256GB SSD • Dual Battery",
+                warranty: "3 Months Testing Warranty • Ready to Use",
+                price: "₹18,500",
+                icon: "fa-laptop-code"
+            },
+            {
+                id: 4,
+                category: "new",
+                badge: "Brand New • Gaming & Editing",
+                badgeColor: "bg-purple-600/20 text-purple-200 border-purple-500/40",
+                name: "HP Victus 15 RTX Gaming",
+                specs: "AMD Ryzen 5 7535HS • 16GB DDR5 • 512GB SSD • RTX 2050 4GB",
+                warranty: "1 Year HP Onsite Warranty + Windows 11 & Office",
+                price: "₹58,500",
+                icon: "fa-gamepad"
+            },
+            {
+                id: 5,
+                category: "refurbished",
+                badge: "Republic Certified Refurbished",
+                badgeColor: "bg-fuchsia-500/20 text-fuchsia-300 border-fuchsia-500/40",
+                name: "HP EliteBook 840 G7",
+                specs: "Intel Core i7 10th Gen • 16GB RAM • 512GB NVMe • Metal Body",
+                warranty: "6 Months LAPGEN Warranty • Like-New Finish",
+                price: "₹29,900",
+                icon: "fa-shield-halved"
+            },
+            {
+                id: 6,
+                category: "secondhand",
+                badge: "Pre-Owned • Student Special",
+                badgeColor: "bg-emerald-500/20 text-emerald-300 border-emerald-500/40",
+                name: "Dell Inspiron 15 3000 Series",
+                specs: "Intel Core i3 10th Gen • 8GB RAM • 256GB SSD • 15.6\" Anti-Glare",
+                warranty: "3 Months Warranty • All Software Pre-Installed",
+                price: "₹16,800",
+                icon: "fa-graduation-cap"
+            }
+        ];
+
+        // 2. Accessories Catalog Data
+        const accessoriesData = [
+            {
+                name: "Original Laptop Chargers & Adapters",
+                desc: "45W, 65W, 90W & USB-C PD chargers for Dell, HP, Lenovo, ASUS, Acer & MacBook.",
+                price: "Starts ₹750",
+                icon: "fa-plug-circle-bolt",
+                color: "text-purple-300 bg-purple-500/15"
+            },
+            {
+                name: "High-Speed NVMe & SATA SSDs",
+                desc: "256GB, 512GB & 1TB Gen3/Gen4 SSDs (Crucial, Samsung, WD) with free OS cloning.",
+                price: "Starts ₹1,650",
+                icon: "fa-hard-drive",
+                color: "text-fuchsia-300 bg-fuchsia-500/15"
+            },
+            {
+                name: "DDR4 & DDR5 Laptop RAM",
+                desc: "8GB & 16GB high-frequency memory modules for instant multitasking boost.",
+                price: "Starts ₹1,450",
+                icon: "fa-memory",
+                color: "text-violet-300 bg-violet-500/15"
+            },
+            {
+                name: "Laptop Backpacks & Sleeves",
+                desc: "Water-resistant padded laptop bags, office backpacks, and shockproof sleeves.",
+                price: "Starts ₹599",
+                icon: "fa-bag-shopping",
+                color: "text-emerald-400 bg-emerald-500/15"
+            },
+            {
+                name: "Wireless Mouse & Keyboard Combos",
+                desc: "Silent ergonomic Bluetooth & 2.4GHz wireless mouse and keyboard sets.",
+                price: "Starts ₹450",
+                icon: "fa-computer-mouse",
+                color: "text-amber-400 bg-amber-500/15"
+            },
+            {
+                name: "Dual-Fan Cooling Pads & Stands",
+                desc: "Aluminum ergonomic risers and silent RGB cooling pads to prevent overheating.",
+                price: "Starts ₹650",
+                icon: "fa-fan",
+                color: "text-rose-400 bg-rose-500/15"
+            },
+            {
+                name: "USB-C Multiport Hubs & Docks",
+                desc: "HDMI 4K, USB 3.0, SD Card Reader, and Ethernet adapters for modern ultrabooks.",
+                price: "Starts ₹899",
+                icon: "fa-usb",
+                color: "text-pink-300 bg-pink-500/15"
+            },
+            {
+                name: "HD Webcams & Headsets",
+                desc: "1080p plug-and-play webcams and noise-cancelling mic headsets for online meetings.",
+                price: "Starts ₹799",
+                icon: "fa-headset",
+                color: "text-cyan-300 bg-cyan-500/15"
+            }
+        ];
+
+        // Render Laptops with Category Filter
+        function renderLaptops(filter = "all") {
+            const grid = document.getElementById("laptop-grid");
+            const filtered = filter === "all" 
+                ? laptopsData 
+                : laptopsData.filter(item => item.category === filter);
+
+            grid.innerHTML = filtered.map(laptop => {
+                const whatsappMsg = encodeURIComponent(
+                    `Hello LAPGEN TECHNOLOGY, I am interested in the "${laptop.name}" (${laptop.badge}) listed at ${laptop.price}. Please share more details.`
+                );
+                return `
+                    <div class="glass-card rounded-3xl p-6 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="px-3 py-1 rounded-full text-xs font-semibold border ${laptop.badgeColor}">
+                                    ${laptop.badge}
+                                </span>
+                                <div class="w-9 h-9 rounded-xl bg-[#090616] border border-purple-900/50 flex items-center justify-center text-purple-300">
+                                    <i class="fa-solid ${laptop.icon}"></i>
+                                </div>
+                            </div>
+
+                            <h3 class="font-display font-bold text-xl text-white leading-snug">${laptop.name}</h3>
+                            <p class="text-sm text-slate-300 mt-2.5 leading-relaxed">${laptop.specs}</p>
+
+                            <div class="mt-4 p-3 rounded-xl bg-[#090616]/90 border border-purple-900/40 flex items-center gap-2 text-xs text-slate-300">
+                                <i class="fa-solid fa-circle-check text-emerald-400 shrink-0"></i>
+                                <span>${laptop.warranty}</span>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 pt-4 border-t border-purple-900/40 flex items-center justify-between gap-3">
+                            <div>
+                                <span class="text-[11px] uppercase tracking-wider text-slate-400 block">Offer Price</span>
+                                <span class="font-display font-extrabold text-2xl text-white">${laptop.price}</span>
+                            </div>
+                            <a href="https://wa.me/${BUSINESS_PHONE}?text=${whatsappMsg}" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm flex items-center gap-1.5 shadow-lg shadow-emerald-600/20 transition">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>Enquire</span>
+                            </a>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        // Filter Tab Switcher
+        function filterLaptops(category) {
+            document.querySelectorAll(".laptop-filter-btn").forEach(btn => {
+                if (btn.dataset.filter === category) {
+                    btn.classList.add("bg-purple-600", "text-white");
+                    btn.classList.remove("text-slate-300");
+                } else {
+                    btn.classList.remove("bg-purple-600", "text-white");
+                    btn.classList.add("text-slate-300");
+                }
+            });
+            renderLaptops(category);
+        }
+
+        // Render Accessories Grid
+        function renderAccessories() {
+            const grid = document.getElementById("accessories-grid");
+            grid.innerHTML = accessoriesData.map(item => {
+                const whatsappMsg = encodeURIComponent(
+                    `Hello LAPGEN TECHNOLOGY, I want to buy / enquire about "${item.name}" (${item.price}).`
+                );
+                return `
+                    <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl ${item.color} flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid ${item.icon}"></i>
+                            </div>
+                            <h3 class="font-bold text-base text-white">${item.name}</h3>
+                            <p class="text-xs sm:text-sm text-slate-400 mt-2 leading-relaxed">${item.desc}</p>
+                        </div>
+                        <div class="mt-5 pt-3.5 border-t border-purple-900/40 flex items-center justify-between">
+                            <span class="font-bold text-sm text-purple-300">${item.price}</span>
+                            <a href="https://wa.me/${BUSINESS_PHONE}?text=${whatsappMsg}" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-lg bg-[#120c29] hover:bg-emerald-600 text-white text-xs font-semibold border border-purple-900/50 flex items-center gap-1.5 transition">
+                                <i class="fa-brands fa-whatsapp"></i>
+                                <span>Buy / Enquire</span>
+                            </a>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        // Helper: Direct WhatsApp Enquiry for Software Items
+        function enquireItem(itemName) {
+            const msg = encodeURIComponent(`Hello LAPGEN TECHNOLOGY, I would like to enquire about: ${itemName}.`);
+            window.open(`https://wa.me/${BUSINESS_PHONE}?text=${msg}`, "_blank", "noopener");
+        }
+
+        // Helper: Custom Toast Notification (No alert())
+        function showToast(message) {
+            const box = document.getElementById("toast-box");
+            const msgEl = document.getElementById("toast-message");
+            msgEl.textContent = message;
+            box.classList.remove("hidden");
+            setTimeout(() => {
+                box.classList.add("hidden");
+            }, 4500);
+        }
+
+        // Service Booking Form Submission -> WhatsApp Redirect
+        document.getElementById("repair-form").addEventListener("submit", function (e) {
+            e.preventDefault();
+            const name = document.getElementById("cust-name").value.trim();
+            const phone = document.getElementById("cust-phone").value.trim();
+            const brand = document.getElementById("laptop-brand").value;
+            const issue = document.getElementById("issue-type").value;
+            const notes = document.getElementById("issue-notes").value.trim();
+
+            if (!name || !phone) {
+                showToast("Please enter your name and mobile number to book a service.");
+                return;
+            }
+
+            const text = `Hello LAPGEN TECHNOLOGY, I want to book a Laptop Service:\n• Name: ${name}\n• Phone: ${phone}\n• Laptop Brand: ${brand}\n• Service Needed: ${issue}${notes ? `\n• Notes: ${notes}` : ""}`;
+            window.open(`https://wa.me/${BUSINESS_PHONE}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+        });
+
+        // Instant Ticket ID Generator inside the page
+        function confirmInstantTicket() {
+            const name = document.getElementById("cust-name").value.trim();
+            const phone = document.getElementById("cust-phone").value.trim();
+            const brand = document.getElementById("laptop-brand").value;
+            const issue = document.getElementById("issue-type").value;
+
+            if (!name || !phone) {
+                showToast("Please fill in your Name and Mobile Number first to generate a Service Ticket ID.");
+                return;
+            }
+
+            const ticketId = "LGT-" + Math.floor(100000 + Math.random() * 900000);
+            const confirmBox = document.getElementById("ticket-confirmation");
+            const detailsEl = document.getElementById("ticket-details");
+
+            detailsEl.innerHTML = `Ticket ID: <strong class="text-white">${ticketId}</strong> for <strong class="text-white">${name}</strong> (${brand} - ${issue}). Quote this ID when calling or visiting us at <strong class="text-cyan-300">+91 88830 78242</strong>.`;
+            confirmBox.classList.remove("hidden");
+            showToast(`Service Ticket ${ticketId} generated! You can also tap "Send Booking via WhatsApp".`);
+        }
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        mobileMenuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+
+        document.querySelectorAll(".mobile-nav-link").forEach(link => {
+            link.addEventListener("click", () => {
+                mobileMenu.classList.add("hidden");
+            });
+        });
+
+        // Animated Counters on Scroll
+        let countersAnimated = false;
+        function animateCounters() {
+            if (countersAnimated) return;
+            const statsSection = document.getElementById("stats-section");
+            if (!statsSection) return;
+
+            const rect = statsSection.getBoundingClientRect();
+            if (rect.top <= window.innerHeight - 60) {
+                countersAnimated = true;
+                document.querySelectorAll(".counter").forEach(counter => {
+                    const target = +counter.getAttribute("data-target");
+                    const duration = 1600;
+                    const stepTime = 20;
+                    const steps = duration / stepTime;
+                    const increment = target / steps;
+                    let current = 0;
+
+                    const timer = setInterval(() => {
+                        current += increment;
+                        if (current >= target) {
+                            counter.textContent = target.toLocaleString("en-IN");
+                            clearInterval(timer);
+                        } else {
+                            counter.textContent = Math.floor(current).toLocaleString("en-IN");
+                        }
+                    }, stepTime);
+                });
+            }
+        }
+
+        // Initialize on Load
+        window.addEventListener("DOMContentLoaded", () => {
+            document.getElementById("current-year").textContent = new Date().getFullYear();
+            renderLaptops("all");
+            renderAccessories();
+            animateCounters();
+        });
+
+        window.addEventListener("scroll", animateCounters);
+    </script>
+</body>
+</html>
